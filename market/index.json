@@ -1,0 +1,50 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Roambus DSH plugins",
+    "zh": "Roambus 插件"
+  },
+  "description": {
+    "en": "Plugins maintained by Roambus, installable straight from GitHub.",
+    "zh": "Roambus 维护的 DSH 插件，可直接从 GitHub 安装。"
+  },
+  "metadata": {
+    "categories": {
+      "ui": {
+        "title": {
+          "en": "UI Enhancements",
+          "zh": "UI 增强"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-display-manager",
+      "title": "Roambus/dsh-display-manager",
+      "description": {
+        "en": "Sidebar fold and display management: collapse the sidebar panel list, and choose which plugin entries appear in the sidebar, the conversation header and footer, the tab row and Settings. Display only — it never enables or disables a plugin.",
+        "zh": "侧栏折叠与显示管理：收起侧栏面板列表，并集中管理左侧、对话窗口顶部/底部、标签栏和设置页分别显示哪些插件条目。只管显示，不启用或停用任何插件。"
+      },
+      "author": "Roambus",
+      "homepage": "https://github.com/Roambus/dsh-display-manager",
+      "repository": {
+        "url": "https://github.com/Roambus/dsh-display-manager"
+      },
+      "metadata": {
+        "category": "ui"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1794235170,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Roambus/dsh-display-manager",
+            "commit": "e47bb4160588bb2e28ee731533f5cdcc01cf73ba"
+          }
+        }
+      ]
+    }
+  ]
+}
